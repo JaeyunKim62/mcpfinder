@@ -1,9 +1,9 @@
 {
-  "lastAwesomeListSync": "2026-12-04T00:37:38.462Z",
-  "lastRegistrySync": "2026-12-04T00:37:38.462Z",
-  "lastNpmSync": "2026-12-04T00:37:38.462Z",
-  "lastGithubEnrich": "2026-12-04T00:37:38.462Z",
-  "lastServerCount": 83647,
+  "lastAwesomeListSync": "2026-12-05T06:58:13.887Z",
+  "lastRegistrySync": "2026-12-05T06:58:13.887Z",
+  "lastNpmSync": "2026-12-05T06:58:13.887Z",
+  "lastGithubEnrich": "2026-12-05T06:58:13.887Z",
+  "lastServerCount": 84877,
   "history": [
     {
       "timestamp": "2026-10-01T10:34:22.000Z",
@@ -316,6 +316,18 @@
       "newServers": 1269,
       "updatedServers": 82378,
       "durationSeconds": 3672.3
+    },
+    {
+      "timestamp": "2026-12-05T06:58:13.887Z",
+      "sources": {
+        "awesomeList": 5068,
+        "registry": 83384,
+        "npm": 5382
+      },
+      "totalAfterMerge": 84877,
+      "newServers": 1230,
+      "updatedServers": 83647,
+      "durationSeconds": 3536.4
     }
   ]
 }
